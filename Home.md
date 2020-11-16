@@ -1,1 +1,12 @@
-Welcome to the Project02-A-RealTime-Translation-Messenger wiki!
+## 👋 안녕하세요, 팀 푸파고의 위키입니다 🥐 🌭 🍩 🥯 🧇
+
+파파고 API를 이용한 실시간 번역 채팅 웹/앱 서비스입니다.
+
+### 팀원
+
+- J002 강근우 🧇
+- J077 박소현 🥐
+- J138 이민환 🌭
+- S006 김근수 🍩
+- S012 김영렬 🥯
+
