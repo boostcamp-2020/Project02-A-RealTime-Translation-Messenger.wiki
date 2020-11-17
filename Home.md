@@ -25,6 +25,6 @@
 
 | 일 | 월  | 화  | 수  | 목  | 금 | 토 | 피어세션 |
 | - |:--:| -- | -- |:--:| -- |:--:|:--:|
-|   | [16](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201116-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [17]() | [18]() | [19]() | [20]() | 21 | |
+|   | [16](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201116-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [17](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201117-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [18]() | [19]() | [20]() | 21 | |
 | 22 | [23]() | [24]() | [25]() | [26]()| [27]()| 28 |  |
 | 29 |  [30]()  | [1]()  | [2]() | [3]() | [4]() | 5  |   |
