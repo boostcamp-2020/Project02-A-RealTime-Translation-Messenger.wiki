@@ -1,4 +1,4 @@
-![pupago_banner03](https://user-images.githubusercontent.com/38778829/99610232-c6735a00-2a54-11eb-93a2-eb09608ce048.png)
+![pupago_banner](https://user-images.githubusercontent.com/38778829/99610310-e99e0980-2a54-11eb-9ecf-a928d5a836f7.jpg)
 
 ## 👋 안녕하세요, 팀 푸파고의 위키입니다 🥐 🌭 🍩 🥯 🧇
 
