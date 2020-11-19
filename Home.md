@@ -1,3 +1,5 @@
+![pupago_banner03](https://user-images.githubusercontent.com/38778829/99610232-c6735a00-2a54-11eb-93a2-eb09608ce048.png)
+
 ## 👋 안녕하세요, 팀 푸파고의 위키입니다 🥐 🌭 🍩 🥯 🧇
 
 파파고 API를 이용한 실시간 번역 채팅 웹/앱 서비스입니다.
