@@ -6,6 +6,7 @@
 ### 📌 기획서
 - [iOS]()   
 - [WEB]()   
+- [디자인](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/%EB%94%94%EC%9E%90%EC%9D%B8)
       
 
 ### 🤙 규칙
