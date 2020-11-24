@@ -18,7 +18,7 @@
 | 일 | 월  | 화  | 수  | 목  | 금 | 토 |
 | - |:--:| -- | -- |:--:| -- |:--:|
 |   | 16 | [17](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201117(%ED%99%94)_%EC%8A%A4%ED%81%AC%EB%9F%BC) | [18](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201118(수)_스크럼) | [19](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201119(%EB%AA%A9)_%EC%8A%A4%ED%81%AC%EB%9F%BC) | [20](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201120(금)_스크럼) | 21 | |
-| 22 | [23](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201123(%EC%9B%94)_%EC%8A%A4%ED%81%AC%EB%9F%BC) | [24]() | [25]() | [26]()| [27]()| 28 |
+| 22 | [23](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201123(%EC%9B%94)_%EC%8A%A4%ED%81%AC%EB%9F%BC) | [24](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201124(화)_스크럼) | [25]() | [26]()| [27]()| 28 |
 | 29 |  [30]()  | [1]()  | [2]() | [3]() | [4]() | 5  | 
  
 
