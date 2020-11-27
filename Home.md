@@ -25,8 +25,8 @@
 ## 📅 회의록 목록
 
 
-| 일 | 월  | 화  | 수  | 목  | 금 | 토 | 회고 |
-| - |:--:| -- | -- |:--:| -- |:--:|:--:|
+| 일 | 월  | 화  | 수  | 목  | 금 | 토 | 회고 | 피어세션 |
+| - |:--:| -- | -- |:--:| -- |:--:|:--:| :--:|
 |   | [16](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201116-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [17](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201117-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [18](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201118-회의록) | [19](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201119(%EB%AA%A9)_%ED%9A%8C%EA%B3%A0%EB%A1%9D) | [20](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201120(금)_회고록) | 21 | [Week 1](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/Sprint-1주차-회고) |
-| 22 | [23](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201123(%EC%9B%94)_%ED%9A%8C%EC%9D%98%EB%A1%9D) | [24](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201124(화)_회의록) | [25](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201125(수)_회의록) | [26](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201126(%EB%AA%A9)_%ED%9A%8C%EC%9D%98%EB%A1%9D)| [27]()| 28 |  |
+| 22 | [23](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201123(%EC%9B%94)_%ED%9A%8C%EC%9D%98%EB%A1%9D) | [24](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201124(화)_회의록) | [25](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201125(수)_회의록) | [26](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/20201126(%EB%AA%A9)_%ED%9A%8C%EC%9D%98%EB%A1%9D)| [27]()| 28 | [Week2]() | [피어세션]() |
 | 29 |  [30]()  | [1]()  | [2]() | [3]() | [4]() | 5  |   |
