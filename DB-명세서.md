@@ -1,43 +1,57 @@
-# DB 명세서
+## DB Overview
 
-## 사용할 DB
-Redis
+사용 DB: Redis
 
-## DB instance 내 Database 수
-3개
+DB instance 내 database 수: 3
 
-### 0번 DB (roomInfo) - 방에 대한 정보를 관리
-```typescript
-key: roomId // STRING
-value: // HASH
-  {
-    code // STRING
-    title // STRING
-    createdAt // DATETIME
-  }
-// 예시
-key: 10
-value:
-  {
-    code: 1AB2,
-    title: 푸파고와 함께 채팅할 사람
-    createdAt: YYYY-MM-DD HH-MM-SS
-  }
+## 상세 설계
+
+### 0번 DB (roomInfo)
+
 ```
 
-``` 1번 DB (roomSockets) - 방마다 들어가있는 소켓을 관리
-key: roomId // STRING
+key: roomCode // STRING
 value: // HASH
-  {
-    socketId // STRING
-  }
-socketId의 value:
-{nickname, language} // STRING(JSON)
-// 예시
-key: 10
+    {
+        title // STRING
+        createdAt // DATETIME
+				isPrivate // STRING
+    }
+
+// 예
+
+key: 1AB2
 value:
-  {
-    msadfkjsf-sdfjkjwe: {nickname: "pupago", language: "korean"}
-    ...
-  }
+    {
+	title: 푸파고와 함께 채팅할 사람
+	createdAt: YYYY-MM-DD HH-MM-SS,
+	isPrivate: 'true'
+    }
+```
+
+### 1번 DB (roomSocketsInfo) - 방마다 들어가있는 소켓을 관리
+
+```
+key: roomCode // STRING
+value: // HASH
+    {
+        socketId // STRING
+    }
+
+socketId의 value:
+{nickname, language, imageLink} // STRING(JSON)
+
+// 예시
+key: 1AB2
+value:
+    {
+	msadfkjsf-sdfjkjwe: {nickname: "pupago", language: "korean", imageLink: "link.png"}
+	...
+    }
+```
+
+### 2번 DB (socketRoom) - 소켓이 어떤 방에 들어가있는지 관리
+```
+key: socketId // STRING
+value: roomCode // STRING
 ```
