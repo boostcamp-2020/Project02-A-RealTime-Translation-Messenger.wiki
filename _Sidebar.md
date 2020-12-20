@@ -2,7 +2,7 @@
 - [Home](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki)
 
 ### 💫 서비스
-- [시연](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/%EC%8B%9C%EC%97%B0)
+- [Web 시연](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/%EC%8B%9C%EC%97%B0)
 
 ### 📌 기획서
 - [iOS]()   
