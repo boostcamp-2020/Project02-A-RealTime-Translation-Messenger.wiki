@@ -3,7 +3,7 @@
 
 ### 💫 서비스
 - [Web 시연](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/Web-시연영상)
-- [iOS 시연]()
+- [iOS 시연](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/iOS-시연영상)
 
 ### 📌 기획서
 - [iOS]()   
