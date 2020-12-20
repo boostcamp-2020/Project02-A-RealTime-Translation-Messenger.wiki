@@ -3,6 +3,7 @@
 ## 👋 안녕하세요, 팀 푸파고의 위키입니다 🥐 🌭 🍩 🥯 🧇
 
 파파고 API를 이용한 실시간 번역 채팅 웹/앱 서비스입니다.
+
 [🎬 유튜브 데모 영상 링크](https://www.youtube.com/watch?v=ho1l1WNCMWQ&feature=youtu.be)
 
 ## 팀원  
