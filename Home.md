@@ -3,6 +3,7 @@
 ## 👋 안녕하세요, 팀 푸파고의 위키입니다 🥐 🌭 🍩 🥯 🧇
 
 파파고 API를 이용한 실시간 번역 채팅 웹/앱 서비스입니다.
+[🎬 유튜브 데모 영상 링크](https://www.youtube.com/watch?v=ho1l1WNCMWQ&feature=youtu.be)
 
 ## 팀원  
 
@@ -11,9 +12,6 @@
 | ![](https://i.imgur.com/zmCKLZz.jpg) | ![](https://i.imgur.com/L6YXjBe.jpg)| ![](https://i.imgur.com/r0KdRs2.jpg) |   ![](https://i.imgur.com/cucP2S4.jpg) | ![](https://i.imgur.com/tX8mqPg.jpg) |
 | **강근우 🧇** | **박소현 🥐** | **이민환 🌭** | **김근수 🍩** | **김영렬 🥯** |
 |**Web 🌐**|**Web 🌐**|**Web 🌐**|**iOS 🍎**|**iOS 🍎**|
-
-## 데모 영상
-[🎬 유튜브 데모 영상 링크](https://www.youtube.com/watch?v=ho1l1WNCMWQ&feature=youtu.be)
 
 
 ## 📅 데일리 스크럼
