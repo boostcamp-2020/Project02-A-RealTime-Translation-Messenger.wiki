@@ -6,13 +6,61 @@
 
 [🎬 유튜브 데모 영상 링크](https://www.youtube.com/watch?v=ho1l1WNCMWQ&feature=youtu.be)
 
-## 팀원  
-
-|J002 |J077 | J138 | S006 | S012|
+## 👨‍🍳 팀 소개
+| [J002](https://github.com/moaikang) |[J077](https://github.com/pje1740) | [J138](https://github.com/kas136) | [S006](https://github.com/kgs19970120) | [S012](https://github.com/rile1036)|
 | :--:| :--:|  :--:  | :--:  | :--:  |
 | ![](https://i.imgur.com/zmCKLZz.jpg) | ![](https://i.imgur.com/L6YXjBe.jpg)| ![](https://i.imgur.com/r0KdRs2.jpg) |   ![](https://i.imgur.com/cucP2S4.jpg) | ![](https://i.imgur.com/tX8mqPg.jpg) |
 | **강근우 🧇** | **박소현 🥐** | **이민환 🌭** | **김근수 🍩** | **김영렬 🥯** |
 |**Web 🌐**|**Web 🌐**|**Web 🌐**|**iOS 🍎**|**iOS 🍎**|
+
+> **강근우** 🧇 : 이유 있는 코드를 짜려고 노력하고, 개발을 즐기는 프론트엔드 개발자입니다.
+
+> **박소현** 🥐 : 사용자 경험과 디자인 시스템에 진심이고 싶은 프론트 엔드 개발자입니다.
+
+> **이민환** 🌭 : 개발이 재밌고 도전이 즐거운 웹 풀스택 개발자입니다.
+
+> **김근수** 🍩 : 항상 새로운 도전거리를 찾아 해매는 iOS🍎 Lover 입니다
+
+> **김영렬 🥯** : 배움에 굶주려 있는 애플러 입니다.
+
+</br>
+
+## 💻 기술 소개
+
+### API
+| API | <img width= 50 src="https://i.imgur.com/2pLrZzB.png"> | <img width = 50 src="https://i.imgur.com/MJrv2aB.png">|
+| :--: | :--: | :--: |
+| **Link** | [파파고 번역 API](https://www.ncloud.com/product/aiService/papagoNmt) | [Clova API](https://www.ncloud.com/product/aiService/ocr) |
+
+</br>
+
+
+### Front-End
+
+| Spec | <img width= 50 src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1566913457/noticon/eh4d0dnic4n1neth3fui.png"> | <img width= 50 src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1566557331/noticon/d5hqar2idkoefh6fjtpu.png"> | <img width= 50 src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1567749614/noticon/zgdaxpaif5ojeduonygb.png"> | <img width= 50 src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1568851518/noticon/lwj3hr9v1yoheimtwc1w.png"> | <img width= 50 src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1566952480/noticon/fyec5eye4l6hyxlpfxze.png"> | <img width= 50 src="https://i.imgur.com/pfnOdTD.png"> |
+| :--: | :--: | :--: | :--: | :--: | :--: | :--: |
+| **Description** | TypeScript | React | Redux | Styled-Components | Storybook | SocketIO |
+
+</br>
+
+### Back-End
+| Spec | <img width= 50 src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1566913457/noticon/eh4d0dnic4n1neth3fui.png"> | <img width= 50 src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1597622806/noticon/avedhz3pvaij65k3ztar.png"> | <img width= 50 src="https://i.imgur.com/pfnOdTD.png"> | <img width= 50 src="https://cdn4.iconfinder.com/data/icons/redis-2/1451/Untitled-2-512.png"> |<img width= 50 src="https://i.imgur.com/1lgBkrb.png"> |
+| :--: | :--: | :--: | :--: | :--: | :--: |
+| **Description** | TypeScript | Express | SocketIO | Redis | PM2 |
+
+</br>
+
+
+### Infrastructure
+| Spec |   <img width= 50 src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1566798146/noticon/lku5cppzh8r7awwsmmko.png"> | <img width= 50 src="https://cdn-images-1.medium.com/max/1200/1*r5KdIfHXaz7UQM4FmZ0D5A.png">|
+| :--: | :--: | :--: |
+| **Description** | Nginx | NCP |
+
+### iOS
+
+| Spec | <img width= 50 src="https://i.imgur.com/zrqZoFO.png"> | <img width= 50 src="https://i.imgur.com/XmtgSnK.png"> | <img width= 50  src="https://i.imgur.com/pfnOdTD.png"> 
+| :--: | :--: | :--: | :--: |
+| **Description** | Swift | RxSwift | SocketIO | 
 
 
 ## 📅 데일리 스크럼
