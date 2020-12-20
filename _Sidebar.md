@@ -19,7 +19,6 @@
 
 
 ### 📝 Documents
-- [API 명세서]()
 - [DB 명세서](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/DB-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ### ⚙️ 기술 스택
