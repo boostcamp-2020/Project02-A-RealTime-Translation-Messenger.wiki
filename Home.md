@@ -12,6 +12,9 @@
 | **강근우 🧇** | **박소현 🥐** | **이민환 🌭** | **김근수 🍩** | **김영렬 🥯** |
 |**Web 🌐**|**Web 🌐**|**Web 🌐**|**iOS 🍎**|**iOS 🍎**|
 
+## 데모 영상
+[🎬 유튜브 데모 영상 링크](https://www.youtube.com/watch?v=ho1l1WNCMWQ&feature=youtu.be)
+
 
 ## 📅 데일리 스크럼
 
