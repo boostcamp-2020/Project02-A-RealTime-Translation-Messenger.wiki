@@ -23,5 +23,5 @@
 - [DB 명세서]()
 
 ### ⚙️ 기술 스택
-- [Web]()  
+- [Web](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/Web_%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)  
 - [iOS]()
