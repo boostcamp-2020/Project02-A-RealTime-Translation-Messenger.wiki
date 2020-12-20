@@ -14,7 +14,7 @@
 - [Github Rule](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### 📃 컨벤션
-- [WEB]()
+- [WEB](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/Web-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [iOS](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/iOS)
 
 
