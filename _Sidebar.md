@@ -5,9 +5,7 @@
 - [Web 시연](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/Web-시연영상)
 - [iOS 시연](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/iOS-시연영상)
 
-### 📌 기획서
-- [iOS]()   
-- [WEB]()   
+### 📌 기획서 
 - [디자인](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/%EB%94%94%EC%9E%90%EC%9D%B8)
       
 
