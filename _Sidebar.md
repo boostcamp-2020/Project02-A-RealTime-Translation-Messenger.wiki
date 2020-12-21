@@ -21,6 +21,7 @@
 ### 📝 Documents
 - [DB 명세서](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/DB-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [API 명세서](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/%EC%84%9C%EB%B2%84-API-%EB%AA%85%EC%84%B8%EC%84%9C)
+- [소켓 명세서](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/%EC%86%8C%EC%BC%93-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ### ⚙️ 기술 스택
 - [Web](https://github.com/boostcamp-2020/Project02-A-RealTime-Translation-Messenger/wiki/Web_%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)  
